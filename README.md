@@ -424,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0304-range-sum-query-2d-immutable) |
 ## Dynamic Programming
@@ -556,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0145-binary-tree-postorder-traversal](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0735-asteroid-collision) |
@@ -618,6 +620,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0918-maximum-sum-circular-subarray) |
 ## Monotonic Stack
