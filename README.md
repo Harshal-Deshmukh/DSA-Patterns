@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1470-shuffle-the-array](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1512-number-of-good-pairs) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1631-path-with-minimum-effort) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1732-find-the-highest-altitude](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1732-find-the-highest-altitude) |
@@ -792,6 +793,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0200-number-of-islands](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0200-number-of-islands) |
 | [0778-swim-in-rising-water](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0785-is-graph-bipartite) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1631-path-with-minimum-effort) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -808,6 +810,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0743-network-delay-time](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1584-min-cost-to-connect-all-points](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1584-min-cost-to-connect-all-points) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -855,4 +858,20 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0127-word-ladder) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
