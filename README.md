@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3718-smallest-missing-multiple-of-k](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3838-weighted-word-mapping](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3842-toggle-light-bulbs) |
 | [3917-count-indices-with-opposite-parity](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3917-count-indices-with-opposite-parity) |
 | [3978-unique-middle-element](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3978-unique-middle-element) |
 | [4020-elevator-requests-i](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/4020-elevator-requests-i) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3668-restore-finishing-order](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3668-restore-finishing-order) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -397,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2974-minimum-number-game](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/2974-minimum-number-game) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -599,6 +602,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2974-minimum-number-game](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/2974-minimum-number-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3842-toggle-light-bulbs) |
 | [4020-elevator-requests-i](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/4020-elevator-requests-i) |
 ## Matrix
 |  |
