@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3794-reverse-string-prefix](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3794-reverse-string-prefix) |
 | [3838-weighted-word-mapping](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -432,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3908-valid-digit-number) |
 ## Design
 |  |
@@ -605,6 +607,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3498-reverse-degree-of-a-string](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/4020-elevator-requests-i) |
 ## Matrix
 |  |
