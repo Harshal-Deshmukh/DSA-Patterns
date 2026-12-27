@@ -37,7 +37,7 @@ public:
         }
 
         int itr=k-1;
-        t=head;
+        
         while(itr--){
             leftLeft=left;
             left=left->next;
