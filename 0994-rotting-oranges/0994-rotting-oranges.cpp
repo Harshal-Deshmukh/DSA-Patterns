@@ -4,7 +4,7 @@ public:
     int y[4] = {0,0,-1,1};
 
     bool valid(int i,int j, int m,int n){
-        if(i<0 || j<0 || i>=n || j>=m) return false;
+        if(i<0 || j<0 || i>=m || j>=n) return false;
         return true;
     }
 
@@ -36,7 +36,7 @@ public:
                     int row = r+x[k];
                     int col = c+y[k];
 
-                    if(valid(row,col,n,m) && grid[row][col]==1){
+                    if(valid(row,col,m,n) && grid[row][col]==1){
                         q.push({row,col});
                         grid[row][col]=2;
                         freshOranges--;
