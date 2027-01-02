@@ -410,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0050-powx-n](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0202-happy-number) |
 | [0371-sum-of-two-integers](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0371-sum-of-two-integers) |
@@ -452,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0022-generate-parentheses](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0152-maximum-product-subarray) |
@@ -476,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Harshal-Deshmukh/DSA-Patterns/tree/master/0509-fibonacci-number) |
 ## Heap (Priority Queue)
 |  |
